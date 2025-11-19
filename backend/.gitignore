@@ -1,0 +1,19 @@
+# backend/.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+*.sqlite3
+*.db
+db.sqlite3
+.DS_Store
+.idea/
+.vscode/

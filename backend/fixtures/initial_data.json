@@ -1,0 +1,44 @@
+[
+    {
+        "model": "ciudades.ciudad",
+        "pk": 1,
+        "fields": {
+            "nombre": "Bogotá",
+            "activo": true
+        }
+    },
+    {
+        "model": "ciudades.ciudad",
+        "pk": 2,
+        "fields": {
+            "nombre": "Medellín",
+            "activo": true
+        }
+    },
+    {
+        "model": "ciudades.ciudad",
+        "pk": 3,
+        "fields": {
+            "nombre": "Armenia",
+            "activo": true
+        }
+    },
+    {
+        "model": "carros.carro",
+        "pk": 1,
+        "fields": {
+            "placa": "AAA123",
+            "color": "Rojo",
+            "fecha_ingreso": "2025-01-01"
+        }
+    },
+    {
+        "model": "carros.carro",
+        "pk": 2,
+        "fields": {
+            "placa": "BBB234",
+            "color": "Negro",
+            "fecha_ingreso": "2025-01-02"
+        }
+    }
+]

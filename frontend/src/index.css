@@ -1,0 +1,20 @@
+
+/* ELIMINA TODO SCROLL HORIZONTAL DE LA APP */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden !important;
+}
+
+/* Opcional: evitar que las cajas se expandan */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
