@@ -58,7 +58,7 @@ frontend-app/
 
 ```bash
 # Clona el repositorio
-git clone <repositorio>
+git clone https://github.com/wabedoyaj/CarFlow-Manager.git
 
 # Entra al directorio del frontend
 cd frontend-app

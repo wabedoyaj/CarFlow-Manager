@@ -51,7 +51,7 @@ backend/
 
 ### 1️⃣ Clonar el proyecto
 ```
-git clone <URL>
+git clone https://github.com/wabedoyaj/CarFlow-Manager.git
 cd backend
 ```
 
